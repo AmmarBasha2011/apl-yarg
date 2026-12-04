@@ -1,0 +1,20 @@
+{
+  "name": "yarg",
+  "package": "yarg",
+  "version": "1.0.0",
+  "title": "مكتبة yarg — مكتبة yarg للغة APL للغة APL",
+  "description": "مكتبة yarg للغة APL. كلمات عربية للغة APL تلف حزمة yarg.",
+  "entry": "yarg_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "yarg"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "yarg"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-yarg"
+}
