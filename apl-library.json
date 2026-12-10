@@ -3,7 +3,7 @@
  "package": "yarg",
  "version": "1.0.0",
  "title": "مكتبة yarg للغة APL",
- "description": "مكتبة yarg للغة APL. كلمات عربية للغة APL تلف حزمة yarg.",
+ "description": "الاستعلام عن حزم PyPI وبياناتها بأسماء عربية: الإصدارات والتنزيل.",
  "entry": "yarg_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
