@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة yarg للغة APL
 
 مكتبة yarg للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `yarg`.
